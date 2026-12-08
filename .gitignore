@@ -1,0 +1,5 @@
+.env
+*.mp3
+transcript.txt
+script.txt
+__pycache__/
